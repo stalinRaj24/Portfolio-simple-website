@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+font-family: "Young Serif", serif;  
+}
+
+.container{
+    padding: 50px;
+}
+.section-one{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+.section-one__contact{
+    margin-top: 10px;
+    color: white;
+    background-color:orangered;
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+    display: inline-block;
+}
+
+.section-one__name{
+    font-size: 40px;
+}
+
+.section-one__role{
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.section-two, .section-three, .section-four, .section-five{
+    margin-top: 20px;
+}
+.section-two__desc, .section-three__desc, .section-four__desc, .section-five__desc{
+    margin-top: 10px;
+}
+
+.section-five{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+.section-five a{
+    color: skyblue;
+}
+.section-three li,.section-four li{
+    list-style: none;
+
+}
+.section-three{
+    background-color: #6462fd;
+    padding: 24px;
+    height: 200px;
+    color: black;
+    display: inline-block;
+    border-radius: 10px;
+    vertical-align: top;
+}
+.section-four{
+    background-color: #fe7517 ;
+    color: black;
+    padding: 24px;
+    height: 200px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: top;
+    
+}
